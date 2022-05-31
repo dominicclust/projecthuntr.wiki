@@ -1,3 +1,1 @@
-
-
-![ProjectHuntr](imgur.com/a/H1iuirK)
+![ProjectHuntr](https://www.imgur.com/a/H1iuirK)
