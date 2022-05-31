@@ -1,4 +1,4 @@
-**The Minimum Viable Product incorporates the following features
+**The Minimum Viable Product incorporates the following features**
 
 
 ## Feature 1: Projects
