@@ -1,1 +1,1 @@
-![ProjectHuntr](https://imgur.com/ftmASgG.png)
+![ProjectHuntr](https://i.imgur.com/HspIEAt.png)
